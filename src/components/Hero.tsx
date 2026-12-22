@@ -30,7 +30,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 px-4 animate-fade-in" style={{
           animationDelay: '0.3s'
         }}>
-            <a href="https://wa.me/61981200911" target="_blank" rel="noopener noreferrer" className="bg-white hover:bg-gray-100 text-[#18252e] px-4 sm:px-6 py-3 rounded-md transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+            <a href="https://wa.me/5561981200911" target="_blank" rel="noopener noreferrer" className="bg-white hover:bg-gray-100 text-[#18252e] px-4 sm:px-6 py-3 rounded-md transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
               <span>Entrar em contato</span>
             </a>
             <a href="#services" className="bg-transparent hover:bg-white/10 text-white border border-white/30 px-4 sm:px-6 py-3 rounded-md transition-all text-sm sm:text-base">

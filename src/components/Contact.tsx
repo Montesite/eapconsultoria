@@ -37,7 +37,7 @@ const Contact = () => {
               <h3 className="text-lg font-semibold text-neutral-900 mb-2">WhatsApp</h3>
               <p className="text-neutral-600 mb-4">Atendimento rápido e prático</p>
               <a 
-                href="https://wa.me/61981200911" 
+                href="https://wa.me/5561981200911" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="bg-[#18252e] hover:bg-[#263a47] text-white px-6 py-2 rounded-md inline-flex items-center justify-center gap-2 transition-all font-medium"
@@ -56,7 +56,7 @@ const Contact = () => {
               <h3 className="text-lg font-semibold text-neutral-900 mb-2">Telefone</h3>
               <p className="text-neutral-600 mb-4">Fale diretamente conosco</p>
               <a 
-                href="tel:+61981200911"
+                href="tel:+5561981200911"
                 className="bg-[#18252e] hover:bg-[#263a47] text-white px-6 py-2 rounded-md inline-flex items-center justify-center gap-2 transition-all font-medium"
               >
                 <span>(61) 98120-0911</span>

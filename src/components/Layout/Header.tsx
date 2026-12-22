@@ -39,7 +39,7 @@ const Header = () => {
               <Mail size={16} className="mr-2" />
               ih-melo@ih-melo.adv.br
             </a>
-            <a href="tel:+61981200911" className="flex items-center hover:text-[#18252e] transition-colors duration-300 whitespace-nowrap">
+            <a href="tel:+5561981200911" className="flex items-center hover:text-[#18252e] transition-colors duration-300 whitespace-nowrap">
               <Phone size={16} className="mr-2" />
               (61) 98120-0911
             </a>
@@ -48,7 +48,7 @@ const Header = () => {
           {/* WhatsApp Button */}
           <div>
             <a 
-              href="https://wa.me/61981200911" 
+              href="https://wa.me/5561981200911" 
               target="_blank"
               rel="noopener noreferrer" 
               className="bg-green-500 hover:bg-green-600 text-white px-4 py-1 rounded-md text-sm flex items-center gap-2 transition-all"

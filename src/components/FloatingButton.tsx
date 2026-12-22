@@ -28,7 +28,7 @@ const FloatingButton = () => {
       {/* Contact Options */}
       <div className={`flex flex-col-reverse items-end mb-3 space-y-reverse space-y-2 transition-all duration-500 ${isOpen ? 'opacity-100 scale-100' : 'opacity-0 scale-95 pointer-events-none'}`}>
         <a 
-          href="https://wa.me/61981200911" 
+          href="https://wa.me/5561981200911" 
           target="_blank" 
           rel="noopener noreferrer"
           className="flex items-center bg-[#18252e] text-white px-4 py-2 rounded-md shadow-lg hover:bg-[#263a47] transition-all duration-300 gap-2 font-medium"
@@ -37,7 +37,7 @@ const FloatingButton = () => {
         </a>
         
         <a 
-          href="tel:+61981200911" 
+          href="tel:+5561981200911" 
           className="flex items-center bg-[#18252e] text-white px-4 py-2 rounded-md shadow-lg hover:bg-[#263a47] transition-all duration-300 gap-2 font-medium"
         >
           <span className="mr-1">Ligar</span>
